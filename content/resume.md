@@ -1,5 +1,5 @@
 ---
-title: 1. Résumé
+title: 2. Résumé PDF
 ---
 
 <div class="button-row" style="text-align: center; margin: 2rem 0; display: flex; gap: 1rem; justify-content: center; align-items: center; flex-wrap: wrap;">
