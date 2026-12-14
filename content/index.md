@@ -17,7 +17,7 @@ ___
 
 - Incoming Master's student (August 2027) studying Mechanical Engineering
 
-- **Skills**: SolidWorks, Siemens NX (CAD, Nastran FEA), ANSYS (Fluent CFD, Mechanical FEA), GD&T, Python, MATLAB
+- **Skills**: SolidWorks, Siemens NX (CAD, Nastran FEA), ANSYS (Fluent CFD, Mechanical FEA), GD&T, Python, MATLAB, SAP Software
 - Currently seeking **Summer 2027** internships in aerospace, preferably in **propulsion, aerodynamics, or anything involving thermal fluid systems**. Connect with me at [michael_lee1@mines.edu](mailto:michael_lee1@mines.edu) or [mlee.engr@proton.me](mailto:mlee.engr@proton.me) and on [LinkedIn](https://www.linkedin.com/in/mlee-engr/).
 
 </div>
@@ -63,7 +63,6 @@ ___
 - **Planned Courses:** Design & Simulation of Thermal Systems, Combustion, Computational Mechanics, Orbital Mechanics
 
 
-
 <div class="experience-header">
   <div class="small-logo">
     <img src="/static/images/nu-logo.svg" alt="nu-logo">
@@ -71,7 +70,7 @@ ___
 
   <div class="experience-company">
     <strong>Northwestern University</strong>
-    <span>B.S. in Mechanical Engineering</span>
+    <span>B.S. in Mechanical Engineering, GPA: 3.2/4.0</span>
   </div>
 
   <div class="experience-meta">
