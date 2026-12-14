@@ -65,7 +65,7 @@ ___
 
 <div class="experience-header">
   <div class="small-logo">
-    <img src="/static/images/nu-logo.svg" alt="nu-logo">
+    <img src="/static/images/northwestern-logo.png" alt="nu-logo">
   </div>
 
   <div class="experience-company">
