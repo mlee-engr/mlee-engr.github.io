@@ -66,7 +66,7 @@ ___
 
 <div class="experience-header">
   <div class="small-logo">
-    <img src="/static/images/NU-logo.png" alt="Mines">
+    <img src="/static/images/NU-logo.png" alt="NU-logo">
   </div>
 
   <div class="experience-company">
