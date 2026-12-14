@@ -133,7 +133,7 @@ assemblies using SolidWorks and Flow CFD software
 machine precision aluminum plates for EUV reticle storage, achieving ± 0.006° measurement spread
 
 - Designed and deployed a semi-automated inspection workflow using Python and ZONE3 for a product line comprising
-thousands of part numbers with varying geometries and resins, saving inspectors ~40 hours per week
+thousands of part numbers with varying geometries and resins, reducing inspection times by ~40hrs/week ($60,000/yr)
 
 - Interpreted GD&T engineering drawings and utilized SolidWorks to design, fabricate, and integrate custom fixtures with
 CMM inspection programs, including one fixture that reduced flatness measurement variation from 14.3% to 3.0%
